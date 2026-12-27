@@ -1,6 +1,6 @@
 {
-  "version": "6.5.7",
-  "download_url": "https://github.com/ahmedomani-mkt/soholi-transfer-releases/releases/download/v6.5.7/SoholiExplore-Setup-6.5.7.exe",
-  "release_page_url": "https://github.com/ahmedomani-mkt/soholi-transfer-releases/releases/tag/v6.5.7",
-  "sha256": "6BD2D9D94E197DF4F0B0C33EAC4A0708C53A3CA0484A006C8E5E4C67FFAFBE6F"
+  "version": "6.6.0",
+  "download_url": "https://github.com/ahmedomani-mkt/soholi-explore/releases/download/v6.6.0/SoholiExplore-Setup-6.6.0.exe",
+  "release_page_url": "https://github.com/ahmedomani-mkt/soholi-explore/releases/tag/v6.6.0",
+  "sha256": "392F2ECFBCF38656DA976943BBCFAD184AB3355B23293C55F14280DB3CC1EBD4"
 }
